@@ -30,28 +30,36 @@ I'm diligent in handling tasks entrusted to me, more so than anyone else...
 -->
 
 
+
 <div align="center">
 <b>⚡ TECH STACK ⚡</b> <br>
 
-<img src="https://img.shields.io/badge/HTML-98FB98?style=fot-the-badge&logo=HTML5&logoColor=E34F26">
-<img src="https://img.shields.io/badge/CSS-98FB98?style=fot-the-badge&logo=css&logoColor=663399">
-<img src="https://img.shields.io/badge/JavaScript-98FB98?style=fot-the-badge&logo=JavaScript&logoColor=F7DF1E">
+<img src="https://img.shields.io/badge/JavaScript-98FB98?style=for-the-badge&logo=JavaScript&logoColor=F7DF1E">
+<img src="https://img.shields.io/badge/Typescript-98FB98?style=for-the-badge&logo=typescript&logoColor=3178C6">
+
 <br />
-<img src="https://img.shields.io/badge/React-CCCCFF?style=fot-the-badge&logo=React&logoColor=61DAFB">
-<img src="https://img.shields.io/badge/Typescript-CCCCFF?style=fot-the-badge&logo=typescript&logoColor=3178C6">
-<img src="https://img.shields.io/badge/Nextjs-CCCCFF?style=fot-the-badge&logo=nextdotjs&logoColor=000000">
+
+<img src="https://img.shields.io/badge/styledcomponents-eafce8?style=for-the-badge&logo=styledcomponents&logoColor=DB7093">
+<img src="https://img.shields.io/badge/tailwindcss-eafce8?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4">
+
 <br />
-<img src="https://img.shields.io/badge/Vercel-E0FFFF?style=fot-the-badge&logo=vercel&logoColor=black">
-<img src="https://img.shields.io/badge/Netlify-E0FFFF?style=fot-the-badge&logo=Netlify&logoColor=#00C7B7">
+<img src="https://img.shields.io/badge/React-CCCCFF?style=for-the-badge&logo=React&logoColor=61DAFB">
+<img src="https://img.shields.io/badge/Nextjs-CCCCFF?style=for-the-badge&logo=nextdotjs&logoColor=000000">
+
 <br />
-<img src="https://img.shields.io/badge/Git-87CEFA?style=fot-the-badge&logo=git&logoColor=F05032">
-<img src="https://img.shields.io/badge/GitHub-87CEFA?style=fot-the-badge&logo=GitHub&logoColor=181717">
-<img src="https://img.shields.io/badge/Gitlab-87CEFA?style=fot-the-badge&logo=gitlab&logoColor=FC6D26">
-<img src="https://img.shields.io/badge/Sourcetree-87CEFA?style=fot-the-badge&logo=sourcetree&logoColor=0052CC">
+<img src="https://img.shields.io/badge/Vercel-E0FFFF?style=for-the-badge&logo=vercel&logoColor=000000">
+<img src="https://img.shields.io/badge/Netlify-E0FFFF?style=for-the-badge&logo=Netlify&logoColor=00C7B7">
+
 <br />
-<img src="https://img.shields.io/badge/Notion-D3FB52?style=fot-the-badge&logo=Notion&logoColor=000000">
-<img src="https://img.shields.io/badge/Slack-D3FB52?style=fot-the-badge&logo=Slack&logoColor=4A154B">
-<img src="https://img.shields.io/badge/Discord-D3FB52?style=fot-the-badge&logo=Discord&logoColor=5865F2">
+<img src="https://img.shields.io/badge/Git-87CEFA?style=for-the-badge&logo=git&logoColor=F05032">
+<img src="https://img.shields.io/badge/GitHub-87CEFA?style=for-the-badge&logo=GitHub&logoColor=181717">
+<img src="https://img.shields.io/badge/Gitlab-87CEFA?style=for-the-badge&logo=gitlab&logoColor=FC6D26">
+<img src="https://img.shields.io/badge/Sourcetree-87CEFA?style=for-the-badge&logo=sourcetree&logoColor=0052CC">
+
+<br />
+<img src="https://img.shields.io/badge/Notion-D3FB52?style=for-the-badge&logo=Notion&logoColor=000000">
+<img src="https://img.shields.io/badge/Slack-D3FB52?style=for-the-badge&logo=Slack&logoColor=4A154B">
+<img src="https://img.shields.io/badge/Discord-D3FB52?style=for-the-badge&logo=Discord&logoColor=5865F2">
 
 </div>
 
