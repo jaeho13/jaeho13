@@ -2,8 +2,7 @@
 
 # 문제의 원인을 파악하고 개선하는<br>프론트엔드 개발자 이재호입니다.
 
-<a href="https://baldeungbul.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-FF5A1F?style=flat-square" alt="Portfolio"></a>
-<a href="https://velog.io/@jaehooo13"><img src="https://img.shields.io/badge/Velog-20C997?style=flat-square&logo=velog&logoColor=white" alt="Velog"></a>
+[Portfolio](https://baldeungbul.vercel.app/) · [Velog](https://velog.io/@jaehooo13)
 
 </div>
 
@@ -19,6 +18,7 @@
       <p>서로 되는 날만 골라 약속을 잡는 일정 공유 앱</p>
       <p><b>기획 · 프론트엔드(웹·앱)</b> | 2인 팀 | 2025.12 ~</p>
       <p>Android · iOS · 웹</p>
+      <p><a href="https://naljaba.kr/">서비스</a> · <a href="https://play.google.com/store/apps/details?id=com.jaehooo13.naljaba">Google Play</a> · <a href="https://apps.apple.com/kr/app/id6767530406">App Store</a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/jaeho13/25nights-showcase"><img src="https://baldeungbul.vercel.app/projects/25nights/village-day16-desktop.webp" width="100%" alt="스물다섯번째 밤 3D 어드벤트 캘린더"></a>
@@ -26,9 +26,12 @@
       <p>사주로 하루 한 칸씩 여는 12월 3D 어드벤트 캘린더</p>
       <p><b>개발 전체(프론트·백엔드)</b> | 3인 팀 | 2026.11 ~ 2026.12</p>
       <p>웹 · 모바일 웹</p>
+      <p><a href="https://www.25nights.com/calendar">서비스</a></p>
     </td>
   </tr>
 </table>
+
+> 두 서비스는 운영 중인 코드라 비공개이며, 쇼케이스 저장소에 화면과 문제 해결 과정을 정리했습니다.
 
 <br>
 
@@ -42,7 +45,3 @@
 | **Backend · DB** | <img src="https://img.shields.io/badge/Java-B07219?style=flat-square&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAAoBAMAAAB%2B0KVeAAAAGFBMVEX%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F8pK8DIAAAACHRSTlMAJEltkrbb%2F1y0%2F6IAAAFaSURBVHjahZKxSgNBFEXPbDZFjMjMhiSIzWbTaxQsjE0kBn%2FAXkQwH6DEr%2FBb7G20shFlsRWijahEd0dBQRKNRXY36yTga2Y43PvmzpuBVLnRav0L1RQo5BRoDaNNJgVLH09M1D6T9lJ%2BUme1XRxpKFfz98Ul%2FVdod6R9YLq3dkXbzGkvnWRntAELA71xZkaSAa42odbjISUwlOhlE%2FYd%2FCzmQL4f3uvxQJIbXTf6Os5px3Bg4T8bF5JYtICqm9gLTfgRPRC0YlnxMHokD8q1qKeytjUoeOmi13wEAE5FQRjcAeV5f%2FpDjQ4Se3HLYm%2Bc0%2B6EWlSGpzeLJxD1xGoqGQZX2gn4p%2Bza2JVsyjuhFmr2ODU6IYO8p9TnxePYW2i6oDyV%2FriZI5kSNEb2TH0lh8h9qdxCdX3u3NUIwPEqI2vQ7b5tXuokhoIQHK9y68eRhCeFRMHrtQZ%2BAfolU6xyeOgVAAAAAElFTkSuQmCC" height="26" alt="Java"> <img src="https://img.shields.io/badge/Supabase-6EE7B7?style=flat-square&logo=supabase&logoColor=black" height="26" alt="Supabase"> <img src="https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white" height="26" alt="PostgreSQL"> |
 | **Infra · Deploy** | <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" height="26" alt="Git"> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" height="26" alt="GitHub Actions"> <img src="https://img.shields.io/badge/Jenkins-4A6572?style=flat-square&logo=jenkins&logoColor=white" height="26" alt="Jenkins"> <img src="https://img.shields.io/badge/AWS_EC2-E07B00?style=flat-square&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAAoBAMAAAB%2B0KVeAAAAGFBMVEX%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F8pK8DIAAAACHRSTlMAJEltkrbb%2F1y0%2F6IAAAFMSURBVHjajZM%2FS8NQFMXPS2%2BELvIi0q2SilicrHQoOFUJOHSJQu3s4hfox%2FCjBLorDtmchCC4SQUHIdbSkEXE%2FHFIbl6qoXqn8368d3NuznsCXCOTVUysRPOW5U4BkdyzIg0V9Qd8xsrqZTt35VpHtxum3i8dFxAQUnAz7imRBkCaewIAzQZwgjYQuwzp%2BN3jYazIzaBo%2BTwN7b%2BxB90u3JQsVUyktdR628whnSo47AOAMAzRUD0NCfTo3EyuFmrnAgCo6aT62ac6PnMBSqegpU9vSEkAosmgQA5GZkK%2FTN4gJQC1A4W6sZf5rB0paHUAYLw8u6xKM2AoDAUNmUP9QsFLO%2F%2Fz0cQesnMnyWHy9CLD9XArTMKvaRFc6vkfe4%2BDu%2Frr4Y%2BIhQSEVBFjjnk99uIgzlMdr76KbfnP%2B1kq0rosN%2F0CPljFS7lm9Q3spk6uRdD9VQAAAABJRU5ErkJggg%3D%3D" height="26" alt="AWS EC2"> <img src="https://img.shields.io/badge/Vercel-E5E7EB?style=flat-square&logo=vercel&logoColor=black" height="26" alt="Vercel"> |
 | **Test · AI** | <img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white" height="26" alt="Claude Code"> <img src="https://img.shields.io/badge/Codex-111827?style=flat-square&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAAoBAMAAAB%2B0KVeAAAAGFBMVEX%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F8pK8DIAAAACHRSTlMAJEltkrbb%2F1y0%2F6IAAAFSSURBVHjabdO9bhNBEADgb8e25PIsEho3xoKCzq7SuoA%2BNPSQZ%2BBpeAT%2BGiQ64jqRiDsU8SM3iDSGa6BxfEdxPvvOYqrVpxntaGc2AfFoWl6e20YHpKcPpWFv2cKTCQx%2Fjvs5JIgXdaGvbxBwvDP3n9U426O7owrTqIGeVHinaXp0OD5rYfpzE%2BK5dkyEBwdmINLpISbR9R8co3zVxFJMUHyft3IjQ7hqZ2ZIk9tW91G1ViwbF80qPLJopE4jh072rYGdqOqysnl5LKBYNl8qxQpuTVt9bnJcpUkTu%2BX8VDnv4XKJxxllV05hTPkRFjOKkBGD2XZSaYQiOalnWeYY4Lor33Uy2B7mscc61nn4fYhvhc2BXSyFTbv%2B4pygPYqrasG%2BNG2TV1i8a2K9yav1vR2%2Bzuv1%2FvH516dhH9YfdusNR2coXub7j4C%2F1%2BP%2B6v0N%2BAf3s1uUsYS8vgAAAABJRU5ErkJggg%3D%3D" height="26" alt="Codex"> <img src="https://img.shields.io/badge/Maestro_MCP-FDE047?style=flat-square&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAAoBAMAAAB%2B0KVeAAAAGFBMVEUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABWNxwqAAAACHRSTlMAJEltkrbb%2F1y0%2F6IAAACJSURBVHjaYwxXYEAH%2F5kYsIBRwcEvyAKPwrMfhA3RBP%2BtfsDA8MERVfvpBzACIfj3AAMDA8P%2F9SiCdyDUbxTBA1DbLiAJ%2FvsANRpFEOaw90iC%2F%2BGuxeYjrIKMSIKM2ATh6gWRBWFp3ABZjQFUN4qgCoQSRfEmswMDAwMDYyBq0JkpMDAwmAlAOAB3eh2G7SA4WgAAAABJRU5ErkJggg%3D%3D" height="26" alt="Maestro MCP"> <img src="https://img.shields.io/badge/Playwright-2E8B34?style=flat-square&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAAoBAMAAAB%2B0KVeAAAAGFBMVEX%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F8pK8DIAAAACHRSTlMAJEltkrbb%2F1y0%2F6IAAAFtSURBVHjavZJNLwNRFIafuTMLSrhTaSKxGYpESCRtLC2UWPMbfPwoGj9ACEuJj1gr2kiIFDU2QmhnLHwseuda3NFO2LuLe07evPfc95z3wH%2BfbCIXP8ncQht04mjLXhn%2BZgqspT%2FP0%2BC0UDuOEx6kxhqmgmXumYwHoO%2FOQ9KDlhtA39zAu0xIclaDwHV5ySQw7eC6wEMGbbVAYUq%2FodaKbdCP%2F7sN67tJZuOQN0YLshaDkfAprV8A1tTKJKgtHwIR0JteNM3Noot3W%2BALxeiK11KTk6qC70TJoVpT2VN%2F0ne07wHhj8z0fBghqADVEF28N2ypENRA7WiE2tw2mu8RNOHV6oEFbjePQuAYG5re8%2FRIF6mrLx7L4x3qCAFnZKUMEcsSshIFNkTd%2FXDiIXKp4QIcPOEA%2B560A0DkAVUxHuly58dlPtZ%2Fcx0bp2tXn03Ta7SR3JCSmXYpaTH6YagDqntti83ocrJe%2Ft%2Bt%2FgZ%2F%2FHuAYhG%2BNwAAAABJRU5ErkJggg%3D%3D" height="26" alt="Playwright"> <img src="https://img.shields.io/badge/Vitest-A3E635?style=flat-square&logo=vitest&logoColor=black" height="26" alt="Vitest"> |
-
-<br>
-
-> 두 서비스는 운영 중인 코드라 비공개이며, 쇼케이스 저장소에 화면과 문제 해결 과정을 정리했습니다.
