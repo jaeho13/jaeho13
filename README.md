@@ -2,7 +2,8 @@
 
 # 문제의 원인을 파악하고 개선하는<br>프론트엔드 개발자 이재호입니다.
 
-[Portfolio](https://baldeungbul.vercel.app/) · [Velog](https://velog.io/@jaehooo13)
+Portfolio: https://baldeungbul.vercel.app<br>
+Velog: https://velog.io/@jaehooo13
 
 </div>
 
